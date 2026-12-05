@@ -128,6 +128,48 @@ if($value[12]=='TRUE'){?>
           Favorite Quote: <?php echo $value[7]; ?>
           <br>
 		<?php };?>
+<!-- Favorite Joke Field -->
+        <?php if (!empty($value[24])) {?> 
+          Favorite Joke: <?php echo $value[24]; ?>
+          <br>
+		<?php };?>  
+<!-- Favorite Books Field -->
+        <?php if (!empty($value[21])) {?> 
+          Favorite Books: <?php echo $value[21]; ?>
+          <br>
+		<?php };?>  
+<!-- Favorite Song Field -->
+        <?php if (!empty($value[28])) {?> 
+          Favorite Songs: <?php echo $value[28]; ?>
+          <br>
+		<?php };?>  
+<!-- Favorite Cities Field -->
+<?php if (!empty($value[15])) {?>
+  Favorite Cities: <?php echo $value[15]; ?>
+  <br>
+<?php };?>
+<!-- Favorite TV Shows Field -->
+<?php if (!empty($value[23])) {?>
+  Favorite TV Shows: <?php echo $value[23]; ?>
+  <br>
+<?php };?>
+<!-- Favorite Thing Field -->
+<?php if (!empty($value[25])) {?>
+  Favorite Thing: <?php echo $value[25]; ?>
+  <br>
+<?php };?>
+<!-- Favorite Project Field -->
+        <?php if (!empty($value[29])) {?>
+          Favorite Project:
+          <?php if (!empty($value[30])) {?>
+            <a href="<?php echo $value[30]; ?>">
+              <?php echo $value[29]; ?>
+            </a>
+          <?php } else { ?>
+            <?php echo $value[29]; ?>
+          <?php };?>
+          <br>
+        <?php };?>             
 <!-- Skills Wanted Field -->
         <?php if (!empty($value[8])) {?> 
           Skills Wanted: <?php echo $value[8]; ?>
