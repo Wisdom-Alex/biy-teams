@@ -22,8 +22,10 @@
    contraptions, kid's art, kid's crafts, toy arts and crafts, 
    art education, camp, after school activities, young engineers">
 	
-	<link rel="stylesheet" type="text/css" href="../css/global.css">
-	<link rel="stylesheet" type="text/css" href="../css/body.css">
+	<!-- <link rel="stylesheet" type="text/css" href="../css/global.css"> -->
+	<!-- <link rel="stylesheet" type="text/css" href="../css/body.css"> -->
+  <link rel="stylesheet" type="text/css" href="global.css">
+	<link rel="stylesheet" type="text/css" href="body.css">
 	
 	<script type="text/javascript">
 
